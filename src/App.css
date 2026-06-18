@@ -1,0 +1,49 @@
+#root {
+  justify-content: center;
+}
+
+.title {
+  font-size: 2rem;
+}
+
+.recipe-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f3f3f3;
+  border-radius: 8px;
+  padding: 24px;
+  width: 300px;
+  min-height: 300px;
+}
+
+.recipe-comment .recipe-title {
+  margin: 0;
+}
+
+.recipe-comment {
+  font-size: 1rem;
+}
+
+.recipe-title {
+  font-size: 1.3rem;
+  margin-top: 24px;
+}
+
+.button {
+  background-color: brown;
+  color: white;
+  margin-top: 24px;
+  width: 150px;
+  height: 60px;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
