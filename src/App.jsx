@@ -26,7 +26,7 @@ function App() {
             }}
           />
         </Recipe>
-        <Recipe>
+        <Recipe onClick={() => alert("Affogato")}>
           <Coffee
             imgSrc={Affogato}
             imgAlt={"Affogato"}
@@ -37,7 +37,7 @@ function App() {
             }}
           />
         </Recipe>
-        <Recipe>
+        <Recipe onClick={() => alert("Caffè Mocha")}>
           <Coffee
             imgSrc={CaffeMocha}
             imgAlt={"Caffè Mocha"}
@@ -48,7 +48,7 @@ function App() {
             }}
           />
         </Recipe>
-        <Recipe>
+        <Recipe onClick={() => alert("Sparkling Mint Espresso")}>
           <Coffee
             imgSrc={SparklingEspresso}
             imgAlt={"Sparkling Mint Espresso"}
@@ -59,7 +59,7 @@ function App() {
             }}
           />
         </Recipe>
-        <Recipe>
+        <Recipe onClick={() => alert("Vanilla Latte")}>
           <Coffee
             imgSrc={VanillaLatte}
             imgAlt={"Vanilla Latte"}
